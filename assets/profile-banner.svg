@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Cristiano Monteiro</title>
+  <desc id="desc">Aspiring game developer. Building games. Learning by making.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101826"/><stop offset="1" stop-color="#172b33"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9fcbc3" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <path d="M960 40 1120 132 960 224 800 132Z M800 132V220L960 312 1120 220V132 M960 224V312" fill="none" stroke="#72b7a7" stroke-opacity=".23" stroke-width="2"/>
+  <path d="M1008 12 1168 104 1008 196 848 104Z" fill="#72b7a7" fill-opacity=".04" stroke="#72b7a7" stroke-opacity=".16"/>
+  <rect x="64" y="64" width="40" height="4" rx="2" fill="#7bc8b1"/>
+  <text x="64" y="105" fill="#a2c9c1" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">ASPIRING GAME DEVELOPER</text>
+  <text x="60" y="169" fill="#f2f1e9" font-family="Arial, sans-serif" font-weight="700" font-size="51">Cristiano Monteiro</text>
+  <text x="64" y="215" fill="#c3d1d2" font-family="Arial, sans-serif" font-size="22">Building games. Learning by making.</text>
+  <text x="64" y="270" fill="#89a6aa" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">GODOT / MOBILE DEVELOPMENT / PORTUGAL</text>
+</svg>
