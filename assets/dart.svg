@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="86" viewBox="0 0 92 86" role="img" aria-label="Dart">
+  <rect x="1" y="1" width="90" height="84" rx="9" fill="#1e192c" stroke="#51405b"/>
+  <g transform="translate(26 11) scale(.83333)"><path fill="#53d6fd" d="M4 14 16 2h13l15 15v20l-7 7H20L4 28Z"/><path fill="#188cd4" d="M4 14h25l15 16v9L30 25l-18 1Z"/><path fill="#0665ab" d="m4 14 31 30H18L4 30Z"/><path fill="#94e9ff" d="m16 2 13 12H4Z"/></g>
+  <text x="46" y="71" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" font-size="15" fill="#fff8ed">Dart</text>
+  <path d="M35 84h22" stroke="#3ebfff" stroke-width="2"/>
+</svg>

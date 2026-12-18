@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="86" viewBox="0 0 92 86" role="img" aria-label="Firebase">
+  <rect x="1" y="1" width="90" height="84" rx="9" fill="#1e192c" stroke="#51405b"/>
+  <g transform="translate(26 11) scale(.83333)"><path fill="#ffce39" d="M6 36 11 3q1-3 3-1l8 14 3-7q1-2 3 0l6 12Z"/><path fill="#fa8a16" d="m6 36 16-21 6 11Z"/><path fill="#ffaf23" d="M6 36 35 8q2-2 3 1l4 27-16 9q-2 1-4 0Z"/><path fill="#ffdc58" d="M6 36 36 8 23 45Z"/></g>
+  <text x="46" y="71" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" font-size="15" fill="#fff8ed">Firebase</text>
+  <path d="M35 84h22" stroke="#ffc044" stroke-width="2"/>
+</svg>

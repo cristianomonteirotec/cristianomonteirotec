@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="86" viewBox="0 0 92 86" role="img" aria-label="Flutter">
+  <rect x="1" y="1" width="90" height="84" rx="9" fill="#1e192c" stroke="#51405b"/>
+  <g transform="translate(26 11) scale(.83333)"><path fill="#53d5ff" d="M4 25 27 2h13L11 32Zm11 10 12-12h13L22 42Z"/><path fill="#1374bc" d="m15 35 7-7 18 18H26Z"/><path fill="#0c93d5" d="m15 35 7-7 7 7-7 7Z"/></g>
+  <text x="46" y="71" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" font-size="15" fill="#fff8ed">Flutter</text>
+  <path d="M35 84h22" stroke="#55dcff" stroke-width="2"/>
+</svg>
