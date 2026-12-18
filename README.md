@@ -1,66 +1,45 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Cristiano Monteiro — aspiring game developer, building games and learning by making" width="100%">
+  <img src="assets/dungeon.gif" width="100%" alt="Cristiano Monteiro, game developer. A knight writes code by torchlight in a pixel-art dungeon.">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=21&amp;duration=2800&amp;pause=1100&amp;color=7BC8B1&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Aspiring+game+developer;Building+Keep+of+the+Damned;Godot+%C2%B7+GDScript+%C2%B7+Mobile+apps;Learning+by+building%2C+one+milestone+at+a+time" alt="Animated introduction: aspiring game developer, building Keep of the Damned with Godot and GDScript" width="100%">
+  <img src="assets/game-tools.svg" alt="Game development — Godot, GDScript, Blender">
+  <img src="assets/mobile-tools.svg" alt="Mobile apps — Flutter, Dart, Firebase">
+  <img src="assets/version-control.svg" alt="Version control — Git, GitHub">
 </p>
 
 <p align="center">
-  <b>Game development · Mobile apps · Portugal</b><br>
-  CTeSP in Mobile Application Development at ISTEC Porto
+  <strong>Looking for a game development internship</strong> · Porto, Portugal · Remote preferred<br>
+  <a href="https://cristianomonteirotec.github.io/Portfolio/">Portfolio</a> ·
+  <a href="mailto:cristiano.monteiro.tec@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/cristiano-monteiro-3b4a32410/">LinkedIn</a> ·
+  <a href="https://linktr.ee/cristiano.monteiro">Linktree</a> ·
+  <a href="https://github.com/cristianomonteirotec?tab=repositories">All repositories</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/cristianomonteirotec/keep-of-the-damned">Current game</a> ·
-  <a href="https://github.com/cristianomonteirotec?tab=repositories">Explore my work</a>
-</p>
+## <img src="assets/torch.svg" width="21" height="28" alt=""> Selected projects
 
-## Hey, I'm Cristiano
+### [Keep of the Damned](https://github.com/cristianomonteirotec/keep-of-the-damned)
 
-I'm studying mobile development and working towards a career making games. I'm learning Godot by building **Keep of the Damned**, a 3D fortress-defence game for Android and PC, one playable milestone at a time.
+**Solo project · Godot 4 · GDScript · Blender · Android and Windows**
 
-I enjoy figuring out how gameplay systems fit together, turning ideas into small prototypes, and making my own 3D models in Blender. My multimedia background also includes photography, video and editing.
+In this 3D tower defence prototype, you have three waves to protect the gate. Spend your coins on a second tower or upgrade the one you already have.
 
-## Tools I'm working with
+I built the wave system, automatic targeting and tower shop. I also modelled the towers in Blender and tested the controls on Android. When you upgrade the starting tower, a metal band appears on the model so you can see the change during combat.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="Godot">
-  <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="GDScript">
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-</p>
+[Run the prototype in Godot](https://github.com/cristianomonteirotec/keep-of-the-damned#play-from-source) · [Explore the gameplay systems](https://github.com/cristianomonteirotec/keep-of-the-damned#inside-the-prototype)
 
+### Flutter team projects
 
-## Currently building
+These are forks of projects I worked on at ISTEC Porto. My commits use my [student account](https://github.com/cristiano-istec).
 
-<a href="https://github.com/cristianomonteirotec/keep-of-the-damned">
-  <img src="https://raw.githubusercontent.com/cristianomonteirotec/keep-of-the-damned/main/docs/assets/repository-banner.svg" alt="Keep of the Damned — a 3D dark-fantasy fortress-defence game" width="100%">
-</a>
+| Project | My contribution |
+| --- | --- |
+| [Ball Game](https://github.com/cristianomonteirotec/Ball_Game_Final_Project) | I added [Firebase sign-in](https://github.com/cristianomonteirotec/Ball_Game_Final_Project/commit/d98002fa0677e6215ed2507e3c8e313ac2bbd4f7) and saved players’ [best maze times in Firestore](https://github.com/cristianomonteirotec/Ball_Game_Final_Project/commit/71761c0c4a2283ef9f46a1d8e00f4ba6097a41e7). Players steer the ball by tilting their phone. |
+| [Restaurant Bill Splitter](https://github.com/cristianomonteirotec/DDM-TP1-Cris-Joao-Joao) | I implemented the [dark theme](https://github.com/cristianomonteirotec/DDM-TP1-Cris-Joao-Joao/commit/45e97c9bb87e4c03947e6810f2a0953297e51c5f) and used [SharedPreferences](https://github.com/cristianomonteirotec/DDM-TP1-Cris-Joao-Joao/commit/4a13f09fa0b42d2541d985fb66345c4904f5d974) to keep bill data between sessions. |
 
-**[Keep of the Damned](https://github.com/cristianomonteirotec/keep-of-the-damned)** · Godot / GDScript / Blender
+## About me
 
-An individual academic project and my main game-development learning journey. The prototype includes automatic tower combat, progressive waves, coins, two tower types, a visual upgrade and a tower shop. Built around mouse and touch input, with Android playtesting throughout development.
+I’m studying Mobile Application Development at ISTEC Porto (CTeSP). I came to games through multimedia, including photography and video editing. I’m particularly interested in making combat easy to follow on a phone.
 
-## More projects
-
-| Project | What I worked on | Context |
-| --- | --- | --- |
-| [Ball Game](https://github.com/cristianomonteirotec/Ball_Game_Final_Project) | A tilt-controlled mobile maze game | Flutter class project; fork |
-| [Restaurant Bill Splitter](https://github.com/cristianomonteirotec/DDM-TP1-Cris-Joao-Joao) | A mobile app to divide restaurant bills | Group class project; fork |
-
-## What I'm looking for
-
-I'm interested in **game-development internships**, especially opportunities to keep learning Godot alongside an experienced team. Remote roles are my priority; hybrid opportunities are possible when travel is manageable.
-
-## Connect with me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/cristiano-monteiro-3b4a32410/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="https://linktr.ee/cristiano.monteiro"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&amp;logo=linktree&amp;logoColor=111827" alt="Linktree"></a>
-  <a href="mailto:cristiano.monteiro.tec@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Cristiano"></a>
-</p>
-
-<p align="center"><sub>Learning by building. Sharing the progress.</sub></p>
+I’d like to learn from a team building games in Godot. I’m open to hybrid work when travel from Porto is practical. [Get in touch](mailto:cristiano.monteiro.tec@gmail.com).
