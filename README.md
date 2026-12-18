@@ -22,6 +22,18 @@ I'm studying mobile development and working towards a career making games. I'm l
 
 I enjoy figuring out how gameplay systems fit together, turning ideas into small prototypes, and making my own 3D models in Blender. My multimedia background also includes photography, video and editing.
 
+## Tools I'm working with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="Godot">
+  <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="GDScript">
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+</p>
+
+
 ## Currently building
 
 <a href="https://github.com/cristianomonteirotec/keep-of-the-damned">
@@ -38,17 +50,6 @@ An individual academic project and my main game-development learning journey. Th
 | --- | --- | --- |
 | [Ball Game](https://github.com/cristianomonteirotec/Ball_Game_Final_Project) | A tilt-controlled mobile maze game | Flutter class project; fork |
 | [Restaurant Bill Splitter](https://github.com/cristianomonteirotec/DDM-TP1-Cris-Joao-Joao) | A mobile app to divide restaurant bills | Group class project; fork |
-
-## Tools I'm working with
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="Godot">
-  <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&amp;logo=godotengine&amp;logoColor=white" alt="GDScript">
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-</p>
 
 ## What I'm looking for
 
