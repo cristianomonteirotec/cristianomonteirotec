@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <strong>Looking for a game development internship</strong> · Porto, Portugal · Remote preferred
+  <strong>Looking for a game development internship</strong> · Porto, Portugal
 </p>
 
 <p align="center">
